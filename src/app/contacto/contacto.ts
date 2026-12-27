@@ -17,6 +17,7 @@ export class Contacto {
   correo: string = '';
   mensaje: string = '';
 
+  
   enviarWhatsApp(){
 
     //me ayuda a validar los campos que si tengan informacion
