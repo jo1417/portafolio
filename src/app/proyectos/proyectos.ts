@@ -25,7 +25,7 @@ export class Proyectos {
       imagen: 'proyecto2.png',
       descripcion: 'Sitio web de mueblería diseñado para mostrar productos por categorías y facilitar el contacto directo con el vendedor a través de WhatsApp para consultas, compras y solicitudes de crédito.',
       url: 'https://github.com/jo1417/mi-proyecto-tienda.git',
-      link: 'homeconfort.pages.dev/home'
+      link: 'https://homeconfort.pages.dev/home'
     },
     {
       nombre: 'Galería de Fotos',
